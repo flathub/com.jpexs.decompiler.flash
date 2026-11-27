@@ -47,8 +47,8 @@
 				{
 					"type": "git",
 					"url": "https://github.com/jindrapetrik/jpexs-decompiler.git",
-					"tag": "version26.5.0",
-					"commit": "8140aefdebee20c799f601923228bcd428feaaed",
+					"tag": "version26.6.0",
+					"commit": "f32d13a03012da273b7614a25f8eadc010ad9781",
 					"dest": "jpexs",
 					"x-checker-data": {
 						"type": "git",
